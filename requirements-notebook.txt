@@ -1,0 +1,11 @@
+# Только для запуска ноутбука. Приложению хватает requirements.txt.
+# ydata-profiling 4.18.4 требует matplotlib<=3.10, поэтому matplotlib здесь 3.10.0, а не 3.10.7.
+pandas==2.3.3
+numpy==2.3.5
+scikit-learn==1.9.1
+scipy==1.16.3
+matplotlib==3.10.0
+seaborn==0.13.2
+ydata-profiling==4.18.4
+setuptools<81  # ydata-profiling импортирует pkg_resources, в новых setuptools его нет
+jupyter
